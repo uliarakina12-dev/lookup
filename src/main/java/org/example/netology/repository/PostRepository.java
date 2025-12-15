@@ -1,12 +1,11 @@
 package org.example.netology.repository;
 
 import org.example.netology.model.Post;
-
 import java.util.Collections;
 import java.util.List;
 import java.util.Optional;
 
-// Stub
+
 public class PostRepository {
   public List<Post> all() {
     return Collections.emptyList();
